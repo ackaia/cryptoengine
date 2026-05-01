@@ -1,0 +1,44 @@
+{
+  "name": "@ackaia/one-crypto-engine",
+  "version": "0.1.0",
+  "description": "Source-available client-side zero-knowledge crypto engine for Ackaia One.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "private": false,
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.js",
+    "./vue": "./src/adapters/vue.js",
+    "./protocol": "./src/protocol.js"
+  },
+  "files": [
+    "src",
+    "docs",
+    "examples",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "ackaia",
+    "ackaia-one",
+    "zero-knowledge",
+    "e2ee",
+    "webcrypto",
+    "aes-gcm"
+  ],
+  "peerDependencies": {
+    "vue": ">=3.4.0"
+  },
+  "peerDependenciesMeta": {
+    "vue": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
