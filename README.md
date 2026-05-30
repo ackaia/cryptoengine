@@ -1,16 +1,16 @@
-# Ackaia One Crypto Engine
+# CipherDrive™ Cryptographic Engine™
 
-**Source-available client-side encryption engine for Ackaia One.**
+**Source-available client-side encryption engine for CipherDrive™.**
 
-Ackaia One exists because digital privacy should not depend on corporate promises,
+CipherDrive™ exists because digital privacy should not depend on corporate promises,
 private infrastructure diagrams, or marketing language that users cannot verify.
 
 Clouds you cannot audit are just someone else's computer scanning your life.
 
 This repository is our answer to that problem.
 
-The Ackaia One Crypto Engine is the browser-side cryptographic engine that powers
-Ackaia One's zero-knowledge file storage model. It is responsible for master key
+The CipherDrive™ Cryptographic Engine™ is the browser-side cryptographic engine that powers
+CipherDrive's zero-knowledge file storage model. It is responsible for master key
 generation, file key wrapping, encrypted metadata, chunk encryption, browser-side
 key persistence, and public share key handling.
 
@@ -30,11 +30,11 @@ privacy-conscious users can inspect the engine directly instead of trusting a
 black box.
 
 It is not a decorative transparency artifact. It is part of our engineering
-contract with the people who use Ackaia One.
+contract with the people who use CipherDrive™.
 
 ## What this proves
 
-Ackaia One encrypts sensitive file material in the client before upload:
+CipherDrive™ encrypts sensitive file material in the client before upload:
 
 - file contents are encrypted in the browser;
 - file names are encrypted in the browser;
@@ -47,7 +47,7 @@ not automatically become user-data compromise. A database leak, object storage
 exposure, internal operator mistake, or backend application failure should not
 grant access to plaintext user files.
 
-That is the practical meaning of zero-knowledge in Ackaia One:
+That is the practical meaning of zero-knowledge in CipherDrive™:
 
 Ackaia can store the vault.
 Ackaia can synchronize the vault.
@@ -58,10 +58,10 @@ Ackaia cannot open the vault.
 
 > Want to see this engine running in real time?
 >
-> Open a free 5GB Sovereign Vault on [Ackaia One](https://ackaia.one) and inspect
+> Open a free 5GB Sovereign Vault on [CipherDrive™](https://cipherdrive.co) and inspect
 > the cryptographic calls in your browser console.
 
-Ackaia One is the production environment powered by this engine. The repository
+CipherDrive™ is the production environment powered by this engine. The repository
 is source-available so the implementation can be reviewed, questioned, tested,
 and compared against what the product claims publicly.
 
@@ -72,7 +72,7 @@ This code is where that trust is earned.
 
 Zero-knowledge does not mean the local device is magically safe. If the browser,
 page runtime, extension environment, or operating system is compromised, local
-key material can be exposed. Ackaia One may persist the master key in IndexedDB
+key material can be exposed. CipherDrive™ may persist the master key in IndexedDB
 for usability. That keeps Ackaia servers zero-knowledge, but it makes the user's
 browser a trusted local key store until the local key is cleared.
 
@@ -177,7 +177,7 @@ codebase.
 - Compatibility support is retained so existing user data remains readable.
 
 The protocol favors conservative, well-understood primitives over novelty.
-Ackaia One does not rely on proprietary encryption, invented ciphers, or security
+CipherDrive™ does not rely on proprietary encryption, invented ciphers, or security
 through obscurity.
 
 New vault wraps use the stronger 600,000-iteration PBKDF2 policy. Historical
@@ -201,7 +201,7 @@ security events. See `docs/metadata-leakage.md`.
 
 This engine is built to support a specific claim:
 
-Ackaia One should be able to operate the storage platform without possessing the
+CipherDrive™ should be able to operate the storage platform without possessing the
 information required to decrypt user files.
 
 That claim depends on several concrete engineering choices:
@@ -217,7 +217,7 @@ That claim depends on several concrete engineering choices:
   decryption;
 - compatibility behavior is explicit rather than hidden.
 
-This is the foundation of digital sovereignty in Ackaia One.
+This is the foundation of digital sovereignty in CipherDrive™.
 
 Users should not need permission from a platform to keep private things private.
 Developers should not need to reverse-engineer a product to know whether its
@@ -229,7 +229,7 @@ The code should be inspectable.
 ## Source-available, not open source
 
 This repository is published for transparency, inspection, and technical trust.
-It allows the community to understand how the Ackaia One cryptographic model is
+It allows the community to understand how the CipherDrive™ cryptographic model is
 implemented and to evaluate whether the product behaves consistently with its
 privacy promises.
 
